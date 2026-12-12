@@ -21,12 +21,12 @@ jobs:
       - name: Commit if changed
         run: |
           rm -f vpngate-jp.yaml ip_check_cache.json
-          if git diff --quiet -- sub.yaml; then
+          git add sub.yaml
+          if git diff --cached --quiet; then
             echo "sub.yaml unchanged"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sub.yaml
           git commit -m "chore: hourly JP home-broadband refresh $(date -u +%FT%TZ)"
           git push
