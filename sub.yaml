@@ -300,10 +300,10 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-02-vpn854025244-847b"
+  - name: "JP-02-vpn291090802-65b4"
     type: openvpn
-    server: 60.125.195.98
-    port: 1615
+    server: 118.104.184.85
+    port: 1878
     proto: tcp
     udp: false
     username: "vpn"
@@ -392,9 +392,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-03-pubvpn-202-22da"
+  - name: "JP-03-pubvpn-229-5d2e"
     type: openvpn
-    server: 219.100.37.197
+    server: 219.100.37.217
     port: 443
     proto: tcp
     udp: false
@@ -484,9 +484,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-04-pubvpn-194-50de"
+  - name: "JP-04-pubvpn-0-2b2b"
     type: openvpn
-    server: 219.100.37.210
+    server: 219.100.37.18
     port: 443
     proto: tcp
     udp: false
@@ -576,9 +576,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-05-pubvpn-206-5465"
+  - name: "JP-05-pubvpn-156-19ab"
     type: openvpn
-    server: 219.100.37.165
+    server: 219.100.37.95
     port: 443
     proto: tcp
     udp: false
@@ -668,9 +668,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-06-pubvpn-192-5f4b"
+  - name: "JP-06-pubvpn-88-ce88"
     type: openvpn
-    server: 219.100.37.209
+    server: 219.100.37.30
     port: 443
     proto: tcp
     udp: false
@@ -760,9 +760,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-07-pubvpn-207-cecf"
+  - name: "JP-07-pubvpn-66-3d14"
     type: openvpn
-    server: 219.100.37.167
+    server: 219.100.37.52
     port: 443
     proto: tcp
     udp: false
@@ -852,9 +852,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-08-pubvpn-118-338c"
+  - name: "JP-08-pubvpn-241-5ce7"
     type: openvpn
-    server: 219.100.37.87
+    server: 219.100.37.182
     port: 443
     proto: tcp
     udp: false
@@ -983,13 +983,13 @@ proxy-groups:
     lazy: false
     proxies:
       - "JP-01-laud-6f4d"
-      - "JP-02-vpn854025244-847b"
-      - "JP-03-pubvpn-202-22da"
-      - "JP-04-pubvpn-194-50de"
-      - "JP-05-pubvpn-206-5465"
-      - "JP-06-pubvpn-192-5f4b"
-      - "JP-07-pubvpn-207-cecf"
-      - "JP-08-pubvpn-118-338c"
+      - "JP-02-vpn291090802-65b4"
+      - "JP-03-pubvpn-229-5d2e"
+      - "JP-04-pubvpn-0-2b2b"
+      - "JP-05-pubvpn-156-19ab"
+      - "JP-06-pubvpn-88-ce88"
+      - "JP-07-pubvpn-66-3d14"
+      - "JP-08-pubvpn-241-5ce7"
   - name: "总出口"
     type: fallback
     url: "https://1.1.1.1/cdn-cgi/trace"
