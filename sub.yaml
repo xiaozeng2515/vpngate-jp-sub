@@ -17,70 +17,9 @@ dns:
     - 223.5.5.5
 
 proxies:
-  - name: "前置-01-ss"
-    type: "ss"
-    server: "45.86.51.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-02-ss"
-    type: "ss"
-    server: "38.107.226.37"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-03-ss"
-    type: "ss"
-    server: "172.111.38.129"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-04-vless"
+  - name: "前置-01-vless"
     type: "vless"
-    server: "5.161.29.23"
-    port: 443
-    uuid: "cdb5ab76-8610-45d9-b22d-dbb351e2b135"
-    udp: true
-    tls: true
-    servername: "www.python.org"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk"
-      short-id: "f79125b987dc2e81"
-    flow: "xtls-rprx-vision"
-  - name: "前置-05-ss"
-    type: "ss"
-    server: "172.111.38.151"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-06-ss"
-    type: "ss"
-    server: "172.111.38.211"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-07-vless"
-    type: "vless"
-    server: "185.230.230.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "前置-08-vless"
-    type: "vless"
-    server: "45.86.51.7"
+    server: "172.252.128.25"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -91,75 +30,66 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "前置-09-ss"
+  - name: "前置-02-ss"
     type: "ss"
-    server: "172.111.38.170"
+    server: "45.86.49.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "前置-10-ss"
-    type: "ss"
-    server: "172.111.38.103"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-11-ss"
-    type: "ss"
-    server: "172.111.38.94"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-12-ss"
-    type: "ss"
-    server: "38.86.135.112"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-13-ss"
-    type: "ss"
-    server: "172.111.38.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-14-ss"
-    type: "ss"
-    server: "185.230.230.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "前置-15-vless"
+  - name: "前置-03-vless"
     type: "vless"
-    server: "172.111.38.129"
+    server: "172.252.128.43"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     servername: "cloudflare.com"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "前置-16-vless"
+  - name: "前置-04-vless"
     type: "vless"
-    server: "5.161.16.83"
-    port: 443
-    uuid: "d2147855-9cea-445e-9e04-16e29f5cdbdb"
+    server: "45.86.49.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
-    servername: "www.oracle.com"
+    servername: "cloudflare.com"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4"
-      short-id: "bec997b2f7"
-  - name: "前置-17-vmess"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "前置-05-ss"
+    type: "ss"
+    server: "137.184.89.151"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "前置-06-ss"
+    type: "ss"
+    server: "45.86.49.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "前置-07-vmess"
     type: "vmess"
-    server: "38.107.226.154"
+    server: "172.252.128.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "前置-08-vmess"
+    type: "vmess"
+    server: "172.252.128.44"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -167,30 +97,138 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-  - name: "前置-18-ss"
+  - name: "前置-09-vmess"
+    type: "vmess"
+    server: "45.86.49.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "前置-10-vless"
+    type: "vless"
+    server: "172.252.128.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "前置-11-vless"
+    type: "vless"
+    server: "169.197.142.126"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "前置-12-vless"
+    type: "vless"
+    server: "173.249.207.201"
+    port: 443
+    uuid: "5d35fcae-4237-4793-a486-9d10288e2e88"
+    udp: true
+    tls: true
+    servername: "aws.amazon.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E"
+      short-id: "d1c51c91c8878dc1"
+    flow: "xtls-rprx-vision"
+  - name: "前置-13-ss"
     type: "ss"
-    server: "172.111.38.206"
+    server: "169.197.142.84"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "前置-14-vless"
+    type: "vless"
+    server: "45.43.206.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "前置-15-ss"
+    type: "ss"
+    server: "79.110.54.186"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "前置-16-vless"
+    type: "vless"
+    server: "45.43.206.61"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "前置-17-vless"
+    type: "vless"
+    server: "45.86.49.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "前置-18-vless"
+    type: "vless"
+    server: "45.43.192.34"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
   - name: "前置-19-ss"
     type: "ss"
-    server: "23.154.136.167"
+    server: "79.110.53.42"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "前置-20-ss"
     type: "ss"
-    server: "38.107.226.194"
+    server: "158.173.4.209"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "JP-01-pubvpn-163-41d4"
+  - name: "JP-01-pubvpn-160-1a33"
     type: openvpn
-    server: 219.100.37.126
+    server: 219.100.37.124
     port: 443
     proto: tcp
     udp: false
@@ -280,9 +318,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-02-pubvpn-209-fb23"
+  - name: "JP-02-pubvpn-71-d25e"
     type: openvpn
-    server: 219.100.37.215
+    server: 219.100.37.25
     port: 443
     proto: tcp
     udp: false
@@ -372,9 +410,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-03-pubvpn-129-e0a4"
+  - name: "JP-03-pubvpn-185-d55d"
     type: openvpn
-    server: 219.100.37.103
+    server: 219.100.37.193
     port: 443
     proto: tcp
     udp: false
@@ -464,9 +502,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-04-pubvpn-206-5465"
+  - name: "JP-04-pubvpn-133-b04e"
     type: openvpn
-    server: 219.100.37.165
+    server: 219.100.37.91
     port: 443
     proto: tcp
     udp: false
@@ -556,9 +594,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-05-pubvpn-229-5d2e"
+  - name: "JP-05-pubvpn-198-6fb9"
     type: openvpn
-    server: 219.100.37.217
+    server: 219.100.37.178
     port: 443
     proto: tcp
     udp: false
@@ -648,9 +686,9 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-06-pubvpn-187-aac8"
+  - name: "JP-06-pubvpn-182-dec0"
     type: openvpn
-    server: 219.100.37.179
+    server: 219.100.37.177
     port: 443
     proto: tcp
     udp: false
@@ -740,10 +778,10 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-07-vpn858819988-d942"
+  - name: "JP-07-vpn965634273-2aaf"
     type: openvpn
-    server: 110.67.14.151
-    port: 1257
+    server: 60.119.28.180
+    port: 1702
     proto: tcp
     udp: false
     username: "vpn"
@@ -832,10 +870,10 @@ proxies:
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
     dialer-proxy: "前置"
-  - name: "JP-08-vpn953960224-48fa"
+  - name: "JP-08-vpn313136357-cbce"
     type: openvpn
-    server: 106.173.94.75
-    port: 1223
+    server: 118.156.137.250
+    port: 1253
     proto: tcp
     udp: false
     username: "vpn"
@@ -934,24 +972,24 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - "前置-01-ss"
+      - "前置-01-vless"
       - "前置-02-ss"
-      - "前置-03-ss"
+      - "前置-03-vless"
       - "前置-04-vless"
       - "前置-05-ss"
       - "前置-06-ss"
-      - "前置-07-vless"
-      - "前置-08-vless"
-      - "前置-09-ss"
-      - "前置-10-ss"
-      - "前置-11-ss"
-      - "前置-12-ss"
+      - "前置-07-vmess"
+      - "前置-08-vmess"
+      - "前置-09-vmess"
+      - "前置-10-vless"
+      - "前置-11-vless"
+      - "前置-12-vless"
       - "前置-13-ss"
-      - "前置-14-ss"
-      - "前置-15-vless"
+      - "前置-14-vless"
+      - "前置-15-ss"
       - "前置-16-vless"
-      - "前置-17-vmess"
-      - "前置-18-ss"
+      - "前置-17-vless"
+      - "前置-18-vless"
       - "前置-19-ss"
       - "前置-20-ss"
   - name: "家宽出口"
@@ -962,14 +1000,14 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - "JP-01-pubvpn-163-41d4"
-      - "JP-02-pubvpn-209-fb23"
-      - "JP-03-pubvpn-129-e0a4"
-      - "JP-04-pubvpn-206-5465"
-      - "JP-05-pubvpn-229-5d2e"
-      - "JP-06-pubvpn-187-aac8"
-      - "JP-07-vpn858819988-d942"
-      - "JP-08-vpn953960224-48fa"
+      - "JP-01-pubvpn-160-1a33"
+      - "JP-02-pubvpn-71-d25e"
+      - "JP-03-pubvpn-185-d55d"
+      - "JP-04-pubvpn-133-b04e"
+      - "JP-05-pubvpn-198-6fb9"
+      - "JP-06-pubvpn-182-dec0"
+      - "JP-07-vpn965634273-2aaf"
+      - "JP-08-vpn313136357-cbce"
   - name: "总出口"
     type: fallback
     url: "https://1.1.1.1/cdn-cgi/trace"
